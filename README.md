@@ -12,6 +12,7 @@
 **Disciplina:** Linguagens Formais e Autômatos
 **Status:** 🟡 Checkpoint 2 — Protótipo
 **Protótipo online:** https://gabrielruizzzz.github.io/motoboy-saude/
+**Vídeo de demonstração:** https://youtu.be/JKTffSqLK8Y
 
 ---
 
@@ -108,6 +109,10 @@ Questionário online com **19 motoboys** (24/10/2026). Análise completa em [doc
 5. Navegue pelas abas Mapa, Região, Dicas e Privacidade.
 
 O código do protótipo está em [index.html](index.html), um único arquivo. Os dados do mapa de exemplo são fictícios e o painel da região usa números fixos (Infosiga SP, jan. a ago./2026); veja os limites em [docs/arquitetura.md](docs/arquitetura.md).
+
+### Vídeo de demonstração
+
+Assista ao protótipo funcionando: [https://youtu.be/JKTffSqLK8Y](https://youtu.be/JKTffSqLK8Y)
 
 ---
 
