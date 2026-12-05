@@ -77,7 +77,8 @@ Questionário online com **19 motoboys** (24/10/2026). Análise completa em [doc
 | Sentem dor lombar com frequência | 57,9% |
 | Sentem estresse ou ansiedade | 52,6% |
 | Trabalham de 11 a 14 horas por dia | 31,6% |
-| Usariam o app (sim ou talvez) | 94,7% |
+| Disseram que usariam o app (sim) | 68,4% |
+| Disseram que talvez usariam | 26,3% |
 | Pagariam algo pelo app | 47,4% |
 
 > Amostra pequena e por conveniência: os resultados indicam tendências.
