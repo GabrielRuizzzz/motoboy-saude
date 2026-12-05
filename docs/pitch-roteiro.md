@@ -31,7 +31,7 @@ Todo dia, milhares de motoboys passam horas no trânsito para entregar o que a g
 
 "Para entender o problema de perto, perguntamos a 19 motoboys. Quase um terço, 31,6%, já sofreu acidente trabalhando. Mais da metade sente dor lombar e estresse ou ansiedade. E 4 de cada 10 se automedicam, ignoram ou adiam o atendimento quando passam mal.
 
-Por isso criamos o Motoboy Saúde, com quatro funções, escolhidas a partir do que eles pediram: lembretes de pausa e água, um botão de emergência com localização, um mapa com postos de saúde e pontos de apoio e descanso, e dicas curtas de saúde e alimentação. E 94,7% disseram que usariam o aplicativo."
+Por isso criamos o Motoboy Saúde, com quatro funções, escolhidas a partir do que eles pediram: lembretes de pausa e água, um botão de emergência com localização, um mapa com postos de saúde e pontos de apoio e descanso, e dicas curtas de saúde e alimentação. E 68,4% disseram que usariam o aplicativo, e outros 26,3% disseram que talvez."
 
 **David — Slides 5 e 6 (cerca de 1 minuto)**
 
@@ -40,3 +40,12 @@ Por isso criamos o Motoboy Saúde, com quatro funções, escolhidas a partir do 
 O app será gratuito para o motoboy, porque mais da metade só usaria de graça. A receita virá de parcerias com restaurantes, farmácias e convênios, algo que os próprios motoboys pediram.
 
 No próximo passo, entregamos o protótipo funcional. O Motoboy Saúde quer ajudar quem trabalha na rua a rodar com saúde e voltar pra casa. Obrigado!"
+
+---
+
+## Dicas para a apresentação
+
+- Treinem uma vez em voz alta, cronometrando
+- Mostrem o logo e as cores da identidade visual em todos os slides
+- Usem poucos textos por slide e deixem os números grandes
+- Tenham o link do repositório no último slide: `github.com/[usuario]/motoboy-saude`
