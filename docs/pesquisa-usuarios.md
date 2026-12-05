@@ -77,7 +77,7 @@
 | Talvez | 5 | 26,3% |
 | Não | 1 | 5,3% |
 
-**94,7% responderam "sim" ou "talvez".**
+**68,4% responderam "sim", 26,3% responderam "talvez" e 5,3% responderam "não".**
 
 **Funcionalidades mais úteis** (até 3 por pessoa)
 
@@ -119,7 +119,7 @@ Sete respondentes escreveram algo. Os temas foram:
 ## 6. Conclusões e impacto no projeto
 
 1. **O problema foi validado:** 1 em cada 3 já sofreu acidente no trabalho, e dor lombar e estresse são comuns.
-2. **Há demanda pelo app:** 94,7% usariam ou talvez usariam.
+2. **Há demanda pelo app:** 68,4% disseram que usariam e outros 26,3% disseram que talvez usariam; só 5,3% rejeitaram.
 3. **Descoberta nova:** pontos de apoio e descanso foram pedidos de forma espontânea. O mapa do MVP pode incluir esses pontos, além de UBS/UPA/hospitais.
 4. **Monetização:** app gratuito para o motoboy, com receita de parcerias (restaurantes, farmácias, convênios e clínicas) e não de assinatura.
 5. **Próximo passo:** definir o escopo do MVP com base nas funções mais votadas.
