@@ -140,7 +140,7 @@ Assista ao protótipo funcionando: [https://youtu.be/JKTffSqLK8Y](https://youtu.
 
 Roteiro e estrutura dos slides em [docs/pitch-roteiro.md](docs/pitch-roteiro.md).
 
-Slides: [Baixar os slides (PPTX)](docs/Motoboy_Sa%C3%BAde%E2%80%94Pitch_inicial.pptx)
+Slides: [Baixar os slides (PPTX)](docs/Motoboy Saúde — Apresentação final.pptx)
 
 ---
 
